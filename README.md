@@ -28,6 +28,7 @@
 - [Finite State Machine Architecture](#-finite-state-machine-architecture)
 - [System Architecture](#️-system-architecture)
 - [Digital Systems Concepts](#-digital-systems-concepts)
+- [Project Screenshots](#-project-screenshots)
 - [Repository Structure](#-repository-structure)
 - [Technologies & Tools](#️-technologies--tools)
 - [Getting Started](#-getting-started)
@@ -60,55 +61,33 @@ The system also incorporates event detection, event counting, LED-based status i
 
 ## 🎬 Presentation & Demonstration
 
-Explore the project presentation, system architecture, hardware implementation, and actual FPGA demonstration.
+Explore the complete project presentation and watch the actual FPGA hardware implementation.
 
-<details>
-<summary><strong>🎞️ CYBERSHIELD Project Presentation</strong></summary>
+### 🎞️ CYBERSHIELD PowerPoint Presentation
 
-### PowerPoint Presentation
+View the complete project presentation through Microsoft PowerPoint Online.
 
-📥 **[OPEN CYBERSHIELD PRESENTATION (PPTX)](https://github.com/CodewithAwais05/Cyber-Shield/blob/main/Screenshots/CYBERSHIELD.pptx)**
+<p align="center">
+  <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FCodewithAwais05%2FCyber-Shield%2Fmain%2FScreenshots%2FCYBERSHIELD.pptx" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN%20PRESENTATION-POWERPOINT%20ONLINE-D83B01?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Open CYBERSHIELD PowerPoint Presentation"/>
+  </a>
+</p>
 
-The presentation covers:
+**[Alternative: Download CYBERSHIELD.pptx](https://github.com/CodewithAwais05/Cyber-Shield/raw/refs/heads/main/Screenshots/CYBERSHIELD.pptx)**
 
-- Project introduction and objectives.
-- Problem statement and proposed solution.
-- System architecture and block diagram.
-- Emergency detection and priority logic.
-- Moore FSM design and state transitions.
-- Digital logic implementation.
-- FPGA hardware configuration.
-- Project demonstration.
-
-</details>
-
-<details>
-<summary><strong>🎥 Nexys A7 FPGA Hardware Implementation</strong></summary>
-
-### Physical FPGA Demonstration
-
-▶️ **[OPEN NEXYS A7 IMPLEMENTATION VIDEO (MP4)](https://github.com/CodewithAwais05/Cyber-Shield/blob/main/Screenshots/Nexys-A7-implementation.mp4)**
+### 🎥 Nexys A7 FPGA Hardware Implementation
 
 Watch CYBERSHIELD operating on the physical Digilent Nexys A7 FPGA development board.
 
-The video demonstrates the hardware setup and emergency detection and control functionality.
+<p align="center">
+  <a href="https://raw.githubusercontent.com/CodewithAwais05/Cyber-Shield/main/Screenshots/Nexys-A7-implementation.mp4" target="_blank">
+    <img src="https://img.shields.io/badge/WATCH%20DEMONSTRATION-PLAY%20VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Nexys A7 FPGA Implementation"/>
+  </a>
+</p>
 
-</details>
+**[Alternative: Open / Download MP4 Video](https://github.com/CodewithAwais05/Cyber-Shield/raw/refs/heads/main/Screenshots/Nexys-A7-implementation.mp4)**
 
-### Project Visual Documentation
-
-The repository also includes visual documentation:
-
-| Resource | Link |
-|---|---|
-| Block Diagram | [View Image](Screenshots/Block_Diagram.png) |
-| State Diagram | [View Image](Screenshots/State_Diagram.png) |
-| Nexys A7 Board | [View Image](Screenshots/Nexys-A7.png) |
-| RTL Schematic | [View Image](Screenshots/RTL_Schematic.png) |
-| Synthesis Schematic | [View Image](Screenshots/Synthesis_Schematic.png) |
-| Waveform | [View Image](Screenshots/WavePaint.png) |
-
-*Image links assume these exact filenames are present in the Screenshots directory.*
+*Note: PowerPoint Online requires access to the publicly available presentation file. Video playback depends on browser support. Both files are hosted in this repository.*
 
 ---
 
@@ -130,7 +109,7 @@ The repository also includes visual documentation:
 | FPGA Development Board | Digilent Nexys A7 |
 | FPGA Device | Xilinx Artix-7 XC7A100T |
 | FPGA Package | CSG324 |
-| HDL | SystemVerilog |
+| Hardware Description Language | SystemVerilog |
 | Development Environment | Xilinx Vivado |
 | System Clock | 100 MHz |
 | Inputs | Onboard switches and buttons |
@@ -254,20 +233,60 @@ This project demonstrates several important concepts from Digital Systems and Di
 | Multiplexing | Seven-segment display control |
 | Reset Logic | System initialization and recovery |
 
+## 🖼️ Project Screenshots
+
+Explore the visual documentation and hardware design resources included in the repository.
+
+### System Architecture
+
+![CYBERSHIELD Block Diagram](Screenshots/Block_Diagram.png)
+
+### FSM State Diagram
+
+![CYBERSHIELD State Diagram](Screenshots/State_Diagram.png)
+
+### FPGA Development Board
+
+![Nexys A7 FPGA](Screenshots/Nexys-A7.png)
+
+### RTL Schematic
+
+![RTL Schematic](Screenshots/RTL_Schematic.png)
+
+### Synthesis Schematic
+
+![Synthesis Schematic](Screenshots/Synthesis_Schematic.png)
+
+### Simulation Waveform
+
+![Simulation Waveform](Screenshots/WavePaint.png)
+
+### Additional Documentation
+
+- [Questa Simulation Screenshot](Screenshots/Questa.png)
+- [Questa Binary Screenshot](Screenshots/Questa_Binary.png)
+- [Reports Screenshot](Screenshots/Reports.png)
+- [CYBERSHIELD Project Report (DOCX)](Screenshots/CYBERSHIELD_Report.docx)
+
 ## 📁 Repository Structure
 
 ```text
 Cyber-Shield/
 │
 ├── constraints/
+│   └── Nexys A7 constraint files
 │
 ├── docs/
+│   └── Project documentation and design resources
 │
 ├── rtl/
+│   └── SystemVerilog source files
 │
 ├── scripts/
+│   └── Build and automation scripts
 │
 ├── sim/
+│   └── Simulation and testbench files
 │
 ├── Screenshots/
 │   ├── Block_Diagram.png
@@ -286,8 +305,6 @@ Cyber-Shield/
 ├── LICENSE
 └── README.md
 ```
-
-*The repository structure reflects the project organization; individual source files may vary.*
 
 ## 🛠️ Technologies & Tools
 
