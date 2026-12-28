@@ -1,0 +1,8 @@
+PASS: priority encoder, 256 combinations (259 checks, 0 failed)
+PASS: severity mapper (16 checks, 0 failed)
+PASS: FSM transitions and Moore outputs (36 checks, 0 failed)
+PASS: event counter (210 checks, 0 failed)
+PASS: debouncer (10 checks, 0 failed)
+PASS: integrated system (41 checks, 0 failed)
+TOTAL: 572 checks, 0 failed -> ALL PASS
+sim/cybershield_tb.sv:190: $finish called at 11660000 (1ps)
