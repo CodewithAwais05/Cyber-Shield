@@ -20,7 +20,7 @@
 ## 📑 Table of Contents
 
 - [Project Overview](#-project-overview)
-- [Project Presentation & Demonstration](#-project-presentation--demonstration)
+- [Presentation & Demonstration](#-presentation--demonstration)
 - [Project Objectives](#-project-objectives)
 - [Hardware Platform](#️-hardware-platform)
 - [Emergency Detection Zones](#-emergency-detection-zones)
@@ -58,13 +58,16 @@ A four-state Moore Finite State Machine manages the overall system status:
 
 The system also incorporates event detection, event counting, LED-based status indication, and a multiplexed seven-segment display.
 
-## 📊 Project Presentation & Demonstration
+## 🎬 Presentation & Demonstration
 
-Explore the complete project presentation and physical FPGA implementation.
+Explore the project presentation, system architecture, hardware implementation, and actual FPGA demonstration.
 
-### 🎞️ Project Presentation
+<details>
+<summary><strong>🎞️ CYBERSHIELD Project Presentation</strong></summary>
 
-📥 **[View / Download CYBERSHIELD Presentation (PPTX)](Screenshots/CYBERSHIELD.pptx)**
+### PowerPoint Presentation
+
+📥 **[OPEN CYBERSHIELD PRESENTATION (PPTX)](https://github.com/CodewithAwais05/Cyber-Shield/blob/main/Screenshots/CYBERSHIELD.pptx)**
 
 The presentation covers:
 
@@ -74,15 +77,38 @@ The presentation covers:
 - Emergency detection and priority logic.
 - Moore FSM design and state transitions.
 - Digital logic implementation.
-- Hardware configuration and demonstration.
+- FPGA hardware configuration.
+- Project demonstration.
 
-### 🎥 FPGA Hardware Implementation
+</details>
 
-▶️ **[Watch Nexys A7 FPGA Implementation Video (MP4)](Screenshots/Nexys-A7-implmentation.mp4)**
+<details>
+<summary><strong>🎥 Nexys A7 FPGA Hardware Implementation</strong></summary>
 
-Watch the CYBERSHIELD system operating on the physical Digilent Nexys A7 FPGA development board.
+### Physical FPGA Demonstration
 
-The implementation video demonstrates the hardware setup and the system's emergency detection and control functionality.
+▶️ **[OPEN NEXYS A7 IMPLEMENTATION VIDEO (MP4)](https://github.com/CodewithAwais05/Cyber-Shield/blob/main/Screenshots/Nexys-A7-implementation.mp4)**
+
+Watch CYBERSHIELD operating on the physical Digilent Nexys A7 FPGA development board.
+
+The video demonstrates the hardware setup and emergency detection and control functionality.
+
+</details>
+
+### Project Visual Documentation
+
+The repository also includes visual documentation:
+
+| Resource | Link |
+|---|---|
+| Block Diagram | [View Image](Screenshots/Block_Diagram.png) |
+| State Diagram | [View Image](Screenshots/State_Diagram.png) |
+| Nexys A7 Board | [View Image](Screenshots/Nexys-A7.png) |
+| RTL Schematic | [View Image](Screenshots/RTL_Schematic.png) |
+| Synthesis Schematic | [View Image](Screenshots/Synthesis_Schematic.png) |
+| Waveform | [View Image](Screenshots/WavePaint.png) |
+
+*Image links assume these exact filenames are present in the Screenshots directory.*
 
 ---
 
@@ -109,7 +135,7 @@ The implementation video demonstrates the hardware setup and the system's emerge
 | System Clock | 100 MHz |
 | Inputs | Onboard switches and buttons |
 | Outputs | LEDs and seven-segment display |
-| External Hardware | Not required for the basic demonstration |
+| External Hardware | Not required for basic demonstration |
 
 The project is designed to operate using the onboard hardware of the Nexys A7 board. External sensors and additional electronic components are not required for the basic demonstration.
 
@@ -231,39 +257,37 @@ This project demonstrates several important concepts from Digital Systems and Di
 ## 📁 Repository Structure
 
 ```text
-CYBERSHIELD-FPGA/
-│
-├── src/
-│   ├── top.sv
-│   ├── input_sync.sv
-│   ├── debounce.sv
-│   ├── priority_encoder.sv
-│   ├── edge_detector.sv
-│   ├── severity_mapper.sv
-│   ├── emergency_fsm.sv
-│   ├── event_counter.sv
-│   └── seven_segment_driver.sv
+Cyber-Shield/
 │
 ├── constraints/
-│   └── nexys_a7.xdc
-│
-├── simulation/
-│   └── testbench.sv
 │
 ├── docs/
-│   ├── block_diagram.drawio
-│   ├── state_diagram.drawio
-│   └── timing_diagram.json
+│
+├── rtl/
+│
+├── scripts/
+│
+├── sim/
 │
 ├── Screenshots/
+│   ├── Block_Diagram.png
 │   ├── CYBERSHIELD.pptx
-│   └── Nexys-A7-implmentation.mp4
+│   ├── CYBERSHIELD_Report.docx
+│   ├── Nexys-A7-implementation.mp4
+│   ├── Nexys-A7.png
+│   ├── Questa.png
+│   ├── Questa_Binary.png
+│   ├── RTL_Schematic.png
+│   ├── Reports.png
+│   ├── State_Diagram.png
+│   ├── Synthesis_Schematic.png
+│   └── WavePaint.png
 │
-├── README.md
-└── LICENSE
+├── LICENSE
+└── README.md
 ```
 
-*Note: The directory structure is illustrative. Update it to match the actual files uploaded to the repository.*
+*The repository structure reflects the project organization; individual source files may vary.*
 
 ## 🛠️ Technologies & Tools
 
@@ -274,6 +298,7 @@ CYBERSHIELD-FPGA/
 | Digilent Nexys A7 | Physical FPGA development and demonstration |
 | Artix-7 FPGA | Target programmable logic device |
 | Draw.io | Architecture and FSM diagrams |
+| Questa | HDL simulation and verification |
 
 ## 🚀 Getting Started
 
@@ -288,7 +313,7 @@ CYBERSHIELD-FPGA/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/CodewithAwais05/CYBERSHIELD-FPGA.git
+git clone https://github.com/CodewithAwais05/Cyber-Shield.git
 ```
 
 ### 2. Open Vivado
@@ -301,27 +326,23 @@ XC7A100T-CSG324-1
 
 ### 3. Add Source Files
 
-Import the SystemVerilog files from the `src/` directory.
+Import the SystemVerilog files from the `rtl/` directory.
 
 ### 4. Add Constraints
 
-Import the Nexys A7 pin assignment file:
-
-```text
-constraints/nexys_a7.xdc
-```
+Import the Nexys A7 pin assignment file from the `constraints/` directory.
 
 ### 5. Run Simulation
 
-Verify the emergency detection logic, priority encoder, FSM transitions, and event counter using the testbench.
+Verify the emergency detection logic, priority encoder, FSM transitions, and event counter using the simulation testbench.
 
 ### 6. Run Synthesis and Implementation
 
 Execute the following Vivado stages:
 
-- Run Synthesis
-- Run Implementation
-- Generate Bitstream
+- Run Synthesis.
+- Run Implementation.
+- Generate Bitstream.
 
 ### 7. Program the FPGA
 
@@ -373,7 +394,7 @@ Potential future extensions include:
 AI Student | Machine Learning Developer | Digital Systems & FPGA Enthusiast
 
 - GitHub: [@CodewithAwais05](https://github.com/CodewithAwais05)
-- Repository: [CYBERSHIELD-FPGA](https://github.com/CodewithAwais05/CYBERSHIELD-FPGA)
+- Project Repository: [Cyber-Shield](https://github.com/CodewithAwais05/Cyber-Shield)
 
 ## 📜 License
 
